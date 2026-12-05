@@ -3,14 +3,14 @@
     <div class="bg" />
 
     <div class="text">
-      <AwarityLogo :size="28" />
+      <AwarityMascot :size="36" />
       <p>Awarity · Quiz-Mockups</p>
     </div>
   </footer>
 </template>
 
 <script lang="ts" setup>
-  import AwarityLogo from './AwarityLogo.vue'
+  import AwarityMascot from './AwarityMascot.vue'
 </script>
 
 <style scoped>

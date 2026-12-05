@@ -2,7 +2,7 @@
   <div>
     <section class="hero">
       <div class="flex items-center justify-center gap-4">
-        <AwarityLogo :size="72" />
+        <AwarityMascot :size="120" />
         <h1 class="hero-title">Awarity</h1>
       </div>
 
@@ -58,7 +58,7 @@
 
 <script lang="ts" setup>
   import type { QuizType } from '@/data/quizzes'
-  import AwarityLogo from '@/components/layout/AwarityLogo.vue'
+  import AwarityMascot from '@/components/layout/AwarityMascot.vue'
   import { modules, quizzes } from '@/data/quizzes'
 
   const typeIcons: Record<QuizType, string> = {

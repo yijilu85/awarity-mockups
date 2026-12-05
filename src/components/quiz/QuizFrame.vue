@@ -49,9 +49,7 @@
     <v-dialog v-model="hintOpen" max-width="560">
       <div class="hint-card">
         <div class="mb-4 flex items-center gap-3">
-          <div class="hint-icon">
-            <v-icon color="navy" icon="mdi-lightbulb-on-outline" size="28" />
-          </div>
+          <AwarityMascot class="shrink-0" :size="72" />
 
           <div>
             <h2 class="text-2xl font-bold">Hinweis</h2>
@@ -123,6 +121,7 @@
 <script lang="ts" setup>
   import type { Quiz } from '@/data/quizzes'
   import { computed, nextTick, ref } from 'vue'
+  import AwarityMascot from '@/components/layout/AwarityMascot.vue'
   import { getModule, quizzes } from '@/data/quizzes'
 
   export interface QuizResult {
@@ -193,16 +192,6 @@
   padding: 2rem;
   color: #103a51;
   border-top: 8px solid #ffd521;
-}
-
-.hint-icon {
-  display: grid;
-  place-items: center;
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  background: #ffd521;
-  flex-shrink: 0;
 }
 
 .wrong-count {

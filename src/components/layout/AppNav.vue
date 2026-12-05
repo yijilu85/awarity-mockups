@@ -1,7 +1,7 @@
 <template>
   <header class="mx-auto flex w-full max-w-[1200px] items-center gap-2 px-4 pt-4 md:px-8">
     <router-link class="flex items-center gap-2 no-underline" to="/">
-      <AwarityLogo :size="40" />
+      <AwarityMascot :size="44" />
       <span class="brand">Awarity</span>
     </router-link>
 
@@ -34,7 +34,7 @@
 
 <script lang="ts" setup>
   import { modules, quizzes } from '@/data/quizzes'
-  import AwarityLogo from './AwarityLogo.vue'
+  import AwarityMascot from './AwarityMascot.vue'
 </script>
 
 <style scoped>
