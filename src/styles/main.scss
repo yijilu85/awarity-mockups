@@ -3,3 +3,95 @@
     font-family: var(--font-mono);
   }
 }
+
+/* Globale Awarity-Styles (nach https://awarity.mylab.th-luebeck.de/) */
+html, body {
+  background-color: #fbf4ce;
+  color: #103a51;
+}
+
+.v-application {
+  font-family: var(--font-body);
+  color: #103a51;
+}
+
+.v-btn {
+  font-family: var(--font-body);
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* "3D"-Buttons mit flacher Schlagschatten-Kante wie auf der Awarity-Seite */
+.v-btn.btn-green {
+  background: #67917b !important;
+  color: #fff !important;
+  box-shadow: 0 5px #ccc8c8;
+
+  &:hover { background: #517a65 !important; }
+}
+
+.v-btn.btn-yellow {
+  background: #ffd521 !important;
+  color: #103a51 !important;
+  box-shadow: 0 5px #67917b;
+
+  &:hover { background: #e3a328 !important; }
+}
+
+.v-btn.btn-danger {
+  background: #d83b19 !important;
+  color: #fff !important;
+  box-shadow: 0 5px #ffd521;
+
+  &:hover { background: #af2304 !important; }
+}
+
+.v-btn.btn-green, .v-btn.btn-yellow, .v-btn.btn-danger {
+  transition: transform .1s ease, box-shadow .1s ease, background .15s ease;
+
+  &:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px #67917b;
+  }
+
+  &.v-btn--disabled {
+    opacity: .5;
+  }
+}
+
+.form-container {
+  padding: 2rem;
+  border-radius: 25px;
+  background: #fcf9e7;
+
+  @media (max-width: 667px) {
+    padding: 1.25rem;
+  }
+}
+
+.page-title {
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #103a51;
+
+  @media (max-width: 667px) {
+    font-size: 2.25rem;
+  }
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #103a51;
+
+  @media (max-width: 667px) {
+    font-size: 1.6rem;
+  }
+}
+
+.mono {
+  font-family: var(--font-mono);
+}

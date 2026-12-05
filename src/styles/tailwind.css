@@ -3,8 +3,8 @@
 @import "tailwindcss/utilities" layer(tailwind-utilities);
 
 @theme {
-  --font-heading: "Roboto", sans-serif;
-  --font-body: "Roboto", sans-serif;
+  --font-heading: Calibri, "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-body: Calibri, "Trebuchet MS", "Segoe UI", sans-serif;
   --font-mono: "Roboto Mono", monospace;
 
   --color-background: rgb(var(--v-theme-background));

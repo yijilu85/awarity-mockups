@@ -7,6 +7,8 @@ import Vuetify, { transformAssetUrls } from 'vite-plugin-vuetify'
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  // Relativer Base-Pfad: funktioniert auf GitHub Pages unter /<repo>/ ohne Anpassung
+  base: './',
   plugins: [
     tailwindcss(),
     Vue({
