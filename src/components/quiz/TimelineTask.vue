@@ -24,13 +24,9 @@
         <p class="mb-2 font-bold">Zusatzinformationen</p>
 
         <div class="flex flex-wrap gap-2">
-          <span v-for="o in quiz.offsets" :key="o" class="info-chip mono">{{ o }} s</span>
+          <span v-for="o in quiz.offsets" :key="o" class="info-chip mono">{{ o }}</span>
         </div>
 
-        <p class="mt-3 text-sm opacity-80">
-          Die Offsets beziehen sich auf <code class="mono">iat</code>.
-          Ordne nbf und exp den richtigen Offset zu.
-        </p>
       </div>
     </div>
 
@@ -56,7 +52,6 @@
           @dragstart="onDragStart($event, m.id)"
         >
           <span class="mono font-bold">{{ m.label }}</span>
-          <span class="text-xs opacity-80">{{ m.description }}</span>
         </button>
       </div>
     </div>

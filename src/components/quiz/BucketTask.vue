@@ -51,7 +51,6 @@
       >
         <div class="bucket-head">
           <span class="text-lg font-bold">{{ bucket.label }}</span>
-          <span class="text-xs opacity-80">{{ bucket.hint }}</span>
         </div>
 
         <div class="bucket-body">

@@ -52,7 +52,7 @@ export type JwtPart = 'header' | 'payload' | 'signature'
 
 export interface BucketQuiz extends QuizBase {
   type: 'bucket'
-  buckets: { id: JwtPart, label: string, hint: string }[]
+  buckets: { id: JwtPart, label: string }[]
   items: { id: string, label: string, bucket: JwtPart }[]
 }
 
@@ -67,7 +67,7 @@ export interface TimelineQuiz extends QuizBase {
   end: number
   step: number
   solution: Record<TimelineMarker, number>
-  markers: { id: TimelineMarker, label: string, description: string }[]
+  markers: { id: TimelineMarker, label: string }[]
 }
 
 export type Quiz = SortQuiz | LogSelectQuiz | BucketQuiz | TimelineQuiz
@@ -162,9 +162,9 @@ export const quizzes: Quiz[] = [
     typeLabel: 'Drag & Drop',
     prompt: 'Ordne die Elemente den JWT-Bestandteilen zu.',
     buckets: [
-      { id: 'header', label: 'Header', hint: 'Technische Angaben' },
-      { id: 'payload', label: 'Payload', hint: 'Claims' },
-      { id: 'signature', label: 'Signature', hint: 'Berechneter Wert' },
+      { id: 'header', label: 'Header' },
+      { id: 'payload', label: 'Payload' },
+      { id: 'signature', label: 'Signature' },
     ],
     items: [
       { id: 'name', label: '"name": "John Doe"', bucket: 'payload' },
@@ -221,9 +221,9 @@ export const quizzes: Quiz[] = [
     step: 5,
     solution: { iat: 13 * 60 + 30, nbf: 13 * 60 + 45, exp: 13 * 60 + 55 },
     markers: [
-      { id: 'iat', label: 'iat', description: 'Issued At' },
-      { id: 'nbf', label: 'nbf', description: 'Not Before' },
-      { id: 'exp', label: 'exp', description: 'Expiration' },
+      { id: 'iat', label: 'iat' },
+      { id: 'nbf', label: 'nbf' },
+      { id: 'exp', label: 'exp' },
     ],
     explanation: [
       {
